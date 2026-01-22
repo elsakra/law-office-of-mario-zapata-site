@@ -1,0 +1,89 @@
+{
+  "company": {
+    "name": "Law Office of Mario Zapata",
+    "tagline": "Providing U.S. Immigration Solutions to Immigrants Worldwide",
+    "description": "Attorney Mario Zapata is dedicated to providing individual and personal service in handling your immigration and criminal case. We offer honest, high-quality representation at an affordable price. Our immigration law firm succeeds in securing the future for you and your family. Mr. Zapata is responsive, accessible, and skilled to resolve your legal issue.",
+    "phone": "(714) 441-2800",
+    "email": "info@mzapatalaw.com",
+    "address": "1100 E. Orangethorpe Avenue Suite 200C, Anaheim, CA 92801",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769036223/auto-site-builder/Law%20Office%20of%20Mario%20Zapata/image_0.png",
+    "primaryColor": "#8B1538",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Providing U.S. Immigration Solutions to Immigrants Worldwide",
+    "subheadline": "Attorney Mario Zapata is dedicated to providing individual and personal service in handling your immigration and criminal case. We offer honest, high-quality representation at an affordable price.",
+    "cta": {
+      "label": "Free Consultation",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1920&h=1080&fit=crop&q=80"
+  },
+  "sections": {
+    "about": {
+      "headline": "About Our Firm",
+      "content": "Attorney Mario Zapata is dedicated to providing individual and personal service in handling your immigration and criminal case. We offer honest, high-quality representation at an affordable price. Our immigration law firm succeeds in securing the future for you and your family. Mr. Zapata is responsive, accessible, and skilled to resolve your legal issue. With 9 years of experience, Mario Zapata will carefully evaluate your matter and implement a strategy at an affordable rate. More importantly, he will ensure that you make decisions that are always in your own best interest.",
+      "image": "https://plus.unsplash.com/premium_photo-1674727219372-4ba6644106bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bGF3JTIwbGlicmFyeSUyMGJvb2tzfGVufDB8MHx8fDE3Njg5Njc2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "values": [
+        {
+          "title": "Free Consultations",
+          "description": "We offer free consultations to evaluate your immigration matter"
+        },
+        {
+          "title": "Flexible Payment Plans",
+          "description": "Our office offers flexible payment plans without any interest"
+        },
+        {
+          "title": "9 Years Experience",
+          "description": "Experienced immigration attorney with proven results"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorney"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      }
+    ],
+    "ctaButton": {
+      "label": "Free Consultation",
+      "href": "/about"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Law Office of Mario Zapata. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Law Office of Mario Zapata - IMMIGRATION LAW - Mario Zapata | Immigration Attorney",
+    "description": "Experienced and Professional Immigration Attorney | Deportation Defense, Adjustment of Status, Waivers, DACA, and much more."
+  }
+}
